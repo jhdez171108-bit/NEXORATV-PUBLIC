@@ -18,3 +18,8 @@ Activa GitHub Pages en **Settings → Pages → Build and deployment → Source:
 - `stream/movie/*.json`
 
 Las URLs de reproducción presentes en los archivos `stream` son públicas porque el cliente necesita acceder a ellas.
+
+
+## Catálogo generado
+
+Última generación: catálogo estático con 517 películas y 23 categorías. La lista M3U fuente permanece en el repositorio privado.
