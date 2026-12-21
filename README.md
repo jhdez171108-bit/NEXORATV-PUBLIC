@@ -22,4 +22,4 @@ Las URLs de reproducción presentes en los archivos `stream` son públicas porqu
 
 ## Catálogo generado
 
-Última generación: catálogo estático con 517 películas y 23 categorías. La lista M3U fuente permanece en el repositorio privado.
+Última generación: catálogo estático con 633 películas y 23 categorías. La lista M3U fuente permanece en el repositorio privado.
